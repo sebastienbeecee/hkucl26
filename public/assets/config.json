@@ -1,0 +1,16 @@
+{
+  "images": {
+    "ball": { "path": "/assets/images/ball.png", "displayWidth": 34 },
+    "keeper": { "path": "/assets/images/keeper.png", "displayWidth": 44 },
+    "bonus": { "path": "/assets/images/bonus.png", "displayWidth": 42 },
+    "field": { "path": "/assets/images/field.png", "displayWidth": 390 }
+  },
+  "goalLayout": {
+    "centerX": 0.5,
+    "top": 0.055,
+    "width": 0.58,
+    "height": 0.088,
+    "keeperY": 0.118,
+    "ballStartY": 0.78
+  }
+}

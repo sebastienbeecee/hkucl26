@@ -1,0 +1,21 @@
+{
+  "generated": "2026-05-27T18:29:08.961Z",
+  "files": {
+    "ball.png": {
+      "width": 64,
+      "height": 64
+    },
+    "keeper.png": {
+      "width": 96,
+      "height": 104
+    },
+    "bonus.png": {
+      "width": 80,
+      "height": 80
+    },
+    "field.png": {
+      "width": 390,
+      "height": 844
+    }
+  }
+}
